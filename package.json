@@ -59,8 +59,8 @@
   },
   "main": "src/index.js",
   "scripts": {
-    "start": "webpack-dev-server --mode development --open",
-    "build": "webpack --mode production",
+    "start": "node init && webpack-dev-server --mode development --open",
+    "build": "node init && webpack --mode production",
     "backend": "node ./backend/bin/www",
     "test": "jest",
     "test:watch": "jest:watch"
